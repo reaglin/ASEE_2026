@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASEE_2026_2</title>
+  <style>
+:root {
+    --bg:         #ffffff;
+    --surface:    #f8f9fa;
+    --border:     #dee2e6;
+    --accent:     #2563eb;
+    --accent-bg:  #eff6ff;
+    --text:       #1e293b;
+    --muted:      #64748b;
+    --bullet-bg:  #f1f5f9;
+    --notes-bg:   #fefce8;
+    --notes-border:#fbbf24;
+    --code-bg:    #f8fafc;
+    --code-border:#e2e8f0;
+    --radius:     8px;
+    --shadow:     0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
+}
+body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; line-height: 1.7; margin: 0; padding: 0; }
+header { background: var(--accent); color: #fff; padding: 2.5rem 2rem 2rem; }
+header h1 { margin: 0 0 .4rem; font-size: 2rem; font-weight: 700; }
+header p  { margin: 0; opacity: .85; font-size: .95rem; }
+main { max-width: 900px; margin: 2rem auto; padding: 0 1.5rem 4rem; }
+.slide-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 1.25rem; box-shadow: var(--shadow); overflow: hidden; }
+.slide-header { display: flex; align-items: center; gap: 1rem; padding: .9rem 1.25rem; cursor: pointer; user-select: none; background: var(--accent-bg); border-bottom: 1px solid var(--border); }
+.slide-header:hover { background: #dbeafe; }
+.slide-num { background: var(--accent); color: #fff; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-size: .8rem; font-weight: 700; flex-shrink: 0; }
+.slide-header h2 { margin: 0; font-size: 1.05rem; font-weight: 600; color: var(--text); flex: 1; }
+.chevron { transition: transform .25s; font-size: .8rem; color: var(--muted); }
+.slide-body { padding: 1.25rem; display: none; }
+.slide-body.open { display: block; }
+.bullets { list-style: none; margin: 0 0 1rem; padding: 0; }
+.bullets li { background: var(--bullet-bg); border-radius: 6px; padding: .55rem .9rem; margin-bottom: .4rem; display: flex; gap: .6rem; align-items: flex-start; }
+.bullets li::before { content: "•"; color: var(--accent); font-weight: 700; flex-shrink: 0; margin-top: .05rem; }
+.notes { background: var(--notes-bg); border-left: 3px solid var(--notes-border); border-radius: 0 6px 6px 0; padding: .75rem 1rem; font-size: .9rem; color: var(--muted); margin-top: .5rem; }
+.notes strong { display: block; margin-bottom: .25rem; color: #92400e; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; }
+/* Document layout */
+.doc-section { margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+.doc-section:last-child { border-bottom: none; }
+.doc-section h2 { color: var(--accent); font-size: 1.4rem; margin: 0 0 1rem; display: flex; gap: .75rem; align-items: center; }
+pre, code { font-family: 'Cascadia Code', 'Consolas', monospace; }
+pre { background: var(--code-bg); border: 1px solid var(--code-border); border-radius: 6px; padding: 1rem; overflow-x: auto; white-space: pre; line-height: 1.5; font-size: .9rem; }
+  </style>
+</head><body>
+  <header>
+    <h1>ASEE_2026_2</h1>
+  </header><main>
+    <div class="doc-section">
+      <h2><span class="slide-num">1</span> Rationale and Theoretical Foundations for AI Integration</h2>
+      <p>AI tools have become pervasive in technical workplaces, yet formal engineering curricula have largely failed to address them systematically. This gap creates an urgent need for pedagogically grounded integration that prepares graduates to use AI with both proficiency and critical judgment.</p>
+<ul>
+  <li><strong>The AI fluency gap is real and immediate:</strong> Students are already using AI tools regardless of institutional policy, making structured, course-level guidance essential rather than optional.</li>
+  <li><strong>Existing research leaves a gap:</strong> Most prior work on AI in higher education focuses on systemic or institutional concerns; little addresses semester-long, course-level student learning outcomes with pedagogical intentionality.</li>
+  <li><strong>Large language models bring both promise and risk:</strong> Opportunities include personalized, on-demand tutoring, while risks such as hallucinations and over-reliance must be explicitly managed through instructional design.</li>
+  <li><strong>Vygotsky's zone of proximal development informs the scaffolding:</strong> Prompt-crafting responsibility is gradually transferred from instructor to student, keeping challenge within reach while building independence over time.</li>
+  <li><strong>Bloom's revised taxonomy maps directly to the framework's phases:</strong> Activities progress from guided recall and comprehension through application and analysis to independent creation and self-evaluation.</li>
+  <li><strong>Constructivist principles keep AI in a supporting role:</strong> AI functions as a cognitive scaffold that extends student reasoning rather than replacing the thinking process itself.</li>
+  <li><strong>Core learning objectives span skills, autonomy, and ethics:</strong> The framework develops practical AI skills for discipline-specific problems, fosters autonomous learning through guided exploration, and establishes ethical frameworks for professional engineering contexts.</li>
+</ul>
+      <div class="notes"><strong>Notes</strong>This topic establishes why AI must be systematically integrated into engineering education and grounds the framework in established learning theory, including Vygotsky&#39;s zone of proximal development and Bloom&#39;s revised taxonomy.</div>
+    </div>
+    <div class="doc-section">
+      <h2><span class="slide-num">2</span> The Three-Phase Scaffolded Framework</h2>
+      <p>The framework organizes AI integration across a full semester into three progressively demanding phases, each shifting more prompt-crafting responsibility to the student. Fifteen graded discussion assignments provide the consistent, repeated practice through which this transfer of autonomy occurs.</p>
+<ul>
+  <li><strong>Progressive scaffolding builds confidence incrementally:</strong> Rather than demanding immediate independent competence, the model moves students through guided, supported, and finally autonomous interactions with AI tools.</li>
+  <li><strong>Phase 1 — Instructor-Provided Prompts:</strong> Instructor-designed prompts target known conceptual difficulties; students focus on documenting and critically analyzing AI responses, and a shared class corpus enables peer comparison.</li>
+  <li><strong>Phase 2 — Guided Prompt Modification:</strong> Broader objectives replace specific prompts, requiring students to customize queries to personal learning goals and career interests, exercising judgment about the direction of their own learning.</li>
+  <li><strong>Phase 3 — Autonomous Prompt Crafting and Self-Evaluation:</strong> Students independently construct prompts from broad objectives, then formally assess whether the AI response adequately addressed their question and identify what additional prompting or external verification is needed.</li>
+  <li><strong>Metacognitive reflection is built into the structure:</strong> Each phase increasingly formalizes self-monitoring, culminating in students who can recognize the limits of an AI response and act on that recognition.</li>
+</ul>
+      <div class="notes"><strong>Notes</strong>This topic details the semester-long three-phase model through which prompt-crafting responsibility is progressively transferred from instructor to student across 15 graded discussion assignments.</div>
+    </div>
+    <div class="doc-section">
+      <h2><span class="slide-num">3</span> Discussion Assignment Structure and Documentation Format</h2>
+      <p>Every discussion assignment follows a standardized four-part documentation format designed to prevent passive transcription and require genuine analytical engagement with AI outputs. Peer review and sample prompts drawn from multiple course domains reinforce the structure's critical-thinking goals.</p>
+<ul>
+  <li><strong>Four-part documentation creates accountability:</strong> Students record the AI tool and version used, the exact prompt submitted, the AI's response, and their own student response and comments — each section serving a distinct analytical purpose.</li>
+  <li><strong>The Student Response and Comments section is the core requirement:</strong> Students must critically evaluate and verify AI outputs against course materials, developing metacognitive awareness of AI limitations rather than accepting responses at face value.</li>
+  <li><strong>Peer review exposes prompt and output variability:</strong> Evaluating a classmate's interaction reinforces critical thinking beyond one's own AI session and deepens understanding of how prompt construction shapes output quality.</li>
+  <li><strong>Sample prompts span a deliberate range of complexity:</strong> From syntax-level coding tasks that build baseline comfort, to conceptual alignment checks, to professionally contextualized engineering scenarios, to security and architecture problems requiring higher-order reasoning AI alone cannot reliably supply.</li>
+  <li><strong>External benchmarking is required for verification:</strong> Independent tools and authoritative course materials serve as checks on AI-generated explanations, and identifying topics where AI commonly errs strengthens students' precision-domain critical evaluation skills.</li>
+</ul>
+      <div class="notes"><strong>Notes</strong>This topic covers the standardized documentation format used across all 15 discussions, the peer review component, and the structural mechanisms designed to prevent passive transcription of AI outputs.</div>
+    </div>
+    <div class="doc-section">
+      <h2><span class="slide-num">4</span> Ethical Considerations and Academic Integrity</h2>
+      <p>Rather than prohibiting AI use, the framework integrates ethical AI practice directly into assignment design, making integrity an outcome of the learning process itself. Students develop verification habits and professional ethical awareness through repeated, accountable engagement with AI tools.</p>
+<ul>
+  <li><strong>Assignment design deters passive copying:</strong> The complexity of engineering problems typically exceeds what unmodified AI responses can reliably address, and mandatory documentation of the full interaction process places personal accountability on every student.</li>
+  <li><strong>Over-reliance risk is addressed structurally:</strong> Requiring verification and reflection on every AI response reinforces that AI amplifies rather than replaces analytical capability, and students themselves recognized that foundational engineering understanding cannot be outsourced.</li>
+  <li><strong>AI hallucinations are treated as a core learning topic:</strong> Verification against authoritative sources is a required assignment component, and developing a skeptical verification habit is explicitly identified as a core AI literacy outcome of the framework.</li>
+  <li><strong>Ethical awareness is framed as a professional engineering competency:</strong> Understanding appropriate boundaries for AI use, navigating ambiguous workplace AI guidelines, and recognizing data security and privacy implications are treated as skills that graduates will need in practice, not merely as academic policy concerns.</li>
+</ul>
+      <div class="notes"><strong>Notes</strong>This topic addresses how the framework integrates ethical AI use and academic integrity through assignment design, mandatory reflection, and a culture of student accountability rather than prohibition.</div>
+    </div>
+    <div class="doc-section">
+      <h2><span class="slide-num">5</span> Research Methodology and Study Design</h2>
+      <p>The study used a quasi-experimental longitudinal design implemented across six courses in a naturalistic classroom context, capturing both engagement and perception outcomes over a full semester. Survey instruments combined Likert-scale and open-ended questions to produce a descriptive dataset appropriate for the scope and sample.</p>
+<ul>
+  <li><strong>Longitudinal design captures growth over time:</strong> Tracking skill development across an entire semester, rather than at a single point, is essential for evaluating a progressive scaffolding model.</li>
+  <li><strong>Six courses provide disciplinary breadth:</strong> Including both undergraduate and graduate-level engineering and IT courses allowed examination of AI integration across different technical backgrounds, prior AI familiarity, and course types, testing the framework's generalizability.</li>
+  <li><strong>Survey instruments balanced breadth and depth:</strong> Likert-scale items quantified student confidence, utility perception, and ethical awareness, while open-ended questions captured nuanced experiences and suggestions not addressable by fixed scales; response rates of 38–45 per question across six courses produced a substantive dataset.</li>
+  <li><strong>Data analysis was explicitly descriptive:</strong> Course-level Likert reporting preserved variation across populations, and inductive thematic coding allowed themes to emerge from student language rather than being imposed by predetermined categories; findings are framed as illustrative rather than causally conclusive.</li>
+</ul>
+      <div class="notes"><strong>Notes</strong>This topic describes the quasi-experimental longitudinal design, participant courses, survey instruments, and data analysis methods used to evaluate the AI integration framework.</div>
+    </div>
+    <div class="doc-section">
+      <h2><span class="slide-num">6</span> Survey Results and Student Outcomes</h2>
+      <p>End-of-semester survey results across all six courses revealed consistent gains in prompt engineering confidence and critical evaluation skills, alongside student concerns about over-reliance and AI accuracy. Students also offered concrete recommendations for strengthening future implementations.</p>
+<ul>
+  <li><strong>AI was valued as an on-demand learning resource:</strong> Students cited availability outside office hours, alternative explanations beyond course materials, and error identification in code and calculations as practical benefits that complemented traditional instruction.</li>
+  <li><strong>Prompt engineering confidence improved across all three phases:</strong> Students who completed the full framework reported confidence in independently crafting AI prompts for technical tasks and anticipated applying those skills directly in their engineering careers.</li>
+  <li><strong>Critical evaluation and verification habits developed measurably:</strong> Students reported routinely cross-checking AI outputs against course materials and external tools; recognition of hallucination risk was especially pronounced among those in precision-oriented engineering courses, and peer review reinforced divergent-output comparison as a critical thinking activity.</li>
+  <li><strong>Over-reliance, accuracy, and job market concerns emerged as key themes:</strong> Students worried that dependence on AI could erode foundational problem-solving skills, expressed concern about precision-domain hallucinations, and raised uncertainty about how AI will affect professional qualifications and competitiveness.</li>
+  <li><strong>Students recommended clearer guidelines, demonstrations, and balance:</strong> Explicit use guidelines, in-class prompt engineering workshops, and a sustained emphasis on foundational learning alongside AI assistance were consistently prioritized suggestions for future iterations.</li>
+  <li><strong>Overall sentiment was affirmative about formal integration:</strong> Students valued having AI structured into coursework rather than left to unsupported informal use, credited the framework with developing professional skills, and identified reflection requirements as what made the integration educationally meaningful rather than superficial.</li>
+</ul>
+      <div class="notes"><strong>Notes</strong>This topic presents findings from the end-of-semester surveys, covering Likert-scale confidence and utility results alongside thematic analysis of open-ended student responses across all six courses.</div>
+    </div>
+    <div class="doc-section">
+      <h2><span class="slide-num">7</span> Conclusions and Future Directions</h2>
+      <p>The three-phase scaffolded framework successfully moved students from passive AI consumers to active, critically evaluating prompt engineers across six diverse courses. The conclusions point toward both the framework's demonstrated effectiveness and a clear agenda for deeper ethical discourse, formal instruction, and expanded research.</p>
+<ul>
+  <li><strong>The scaffolded model achieved its primary goal:</strong> Students progressed to independent prompt crafting, maintained analytical rigor through structured documentation, and used peer review to develop critical comparison skills — all central outcomes of the design.</li>
+  <li><strong>Key AI literacy gains were observed across three dimensions:</strong> Confidence in writing effective prompts for discipline-specific problems, active verification of AI outputs against authoritative sources, and recognition of AI literacy as a professional career skill rather than an academic shortcut.</li>
+  <li><strong>Formal prompt engineering instruction is recommended:</strong> Structured guidance on prompt construction would accelerate skill development beyond what repetition alone achieves, and guidance on selecting domain-specific AI tools would prepare students for the varied AI ecosystem they will encounter professionally.</li>
+  <li><strong>Future assignments should emphasize process over output:</strong> Shifting focus toward the AI-human collaborative reasoning process and logic verification, rather than finished output production, would deepen the analytical rigor the framework already cultivates.</li>
+  <li><strong>Ethical discourse must be formalized and expanded:</strong> Data security, privacy, and professional boundary discussions warrant dedicated curricular space rather than incidental mention, and the framework should be extended to additional engineering disciplines to test scalability.</li>
+  <li><strong>Controlled longitudinal research is the necessary next step:</strong> Moving beyond descriptive findings toward quantifiable causal learning outcomes requires experimental designs that the present naturalistic study was not structured to provide.</li>
+</ul>
+      <div class="notes"><strong>Notes</strong>This topic summarizes the effectiveness of the framework, key improvements in student AI literacy, and recommendations for expanding and refining AI integration in engineering and IT education.</div>
+    </div>
+  </main>
+
+<footer class="presemaker-credit" style="margin-top:2rem;padding:14px 0;border-top:1px solid #ddd;text-align:center;font:13px/1.4 -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#777;">Created with <a href="https://apps.microsoft.com/detail/9mt854nv3fgf?hl=en-US&amp;gl=US" target="_blank" rel="noopener" style="color:#3b6ea5;text-decoration:none;">PreseMaker</a></footer>
+</body></html>

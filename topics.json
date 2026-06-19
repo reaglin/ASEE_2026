@@ -1,0 +1,953 @@
+{
+  "ModuleFolderName": "ASEE_2026_2",
+  "CourseName": "__PRESEMAKER_PROJECT_CONTEXT__",
+  "GeneratedDate": "2026-06-18T15:45:31.7566893-04:00",
+  "ModifiedDate": "2026-06-18T15:45:31.7595136-04:00",
+  "Outcomes": [
+    {
+      "Id": "ea596d54-fd50-4bba-bcfd-1e8ed32a2808",
+      "Text": "Explain the rationale and theoretical foundations for integrating AI tools into technical engineering courses using a scaffolded pedagogical framework.",
+      "SortOrder": 0
+    },
+    {
+      "Id": "de8b6297-6392-4428-a446-4dac3588c340",
+      "Text": "Identify the three progressive phases of prompt responsibility and the role each phase plays in developing student AI literacy.",
+      "SortOrder": 1
+    },
+    {
+      "Id": "e0ece6b7-9409-4f9d-9549-6c5051a5085d",
+      "Text": "Apply structured AI discussion assignment formats to document, analyze, and critically evaluate AI-generated responses in discipline-specific engineering contexts.",
+      "SortOrder": 2
+    },
+    {
+      "Id": "06538adc-0fb6-40ed-82ed-d6f861f3fa8e",
+      "Text": "Analyze student survey findings to assess improvements in AI confidence, prompt effectiveness, accuracy verification, and ethical awareness.",
+      "SortOrder": 3
+    },
+    {
+      "Id": "2b4bb252-9d70-4c20-936f-396135fd1a3b",
+      "Text": "Evaluate ethical considerations and academic integrity mechanisms associated with AI use in engineering education.",
+      "SortOrder": 4
+    },
+    {
+      "Id": "a55b0881-7c5a-43ef-9351-c5529bbf98db",
+      "Text": "Create recommendations for future AI integration implementations based on student feedback and observed outcomes.",
+      "SortOrder": 5
+    }
+  ],
+  "Topics": [
+    {
+      "Id": "bde7edf8-7a38-40e7-9fac-39568563dabf",
+      "Title": "Rationale and Theoretical Foundations for AI Integration",
+      "Summary": "This topic establishes why AI must be systematically integrated into engineering education and grounds the framework in established learning theory, including Vygotsky\u0027s zone of proximal development and Bloom\u0027s revised taxonomy.",
+      "SortOrder": 0,
+      "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "Elements": [
+        {
+          "Id": "080bf041-7204-41c1-8b94-cd7ca465a813",
+          "TopicId": "bde7edf8-7a38-40e7-9fac-39568563dabf",
+          "Title": "The AI Fluency Gap in Engineering Education",
+          "BodyText": "Most engineering curricula have not systematically addressed how students should learn to use AI tools responsibly and effectively, creating a gap between industry practice and academic preparation.",
+          "Notes": "The paper notes that AI adoption in industry accelerates while educational institutions either prohibit or ignore it. The challenge is framed not as whether students use AI, but whether they are taught to use it skillfully and critically.",
+          "SortOrder": 0,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "87c1d65c-017b-44a1-b824-c871e11e67ae",
+              "Text": "AI tools are already pervasive in technical and engineering workplaces yet remain largely unaddressed in formal curricula.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "85621e28-746c-48b5-a5e7-f8c9ee30c073",
+              "Text": "Students are already using AI tools regardless of institutional policy, making structured guidance essential.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "31a40aec-1513-4280-b458-9dc4e59e1284",
+              "Text": "Engineering graduates must be proficient in leveraging AI while maintaining critical judgment to verify outputs.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "ddb02686-a2ba-4b22-bc6a-bceab90eebaf",
+          "TopicId": "bde7edf8-7a38-40e7-9fac-39568563dabf",
+          "Title": "Prior Research on AI in Higher Education",
+          "BodyText": "Research confirms that AI tools can enhance student learning when properly scaffolded, though most studies focus on institutional or systemic levels rather than individual learner experience.",
+          "Notes": "Zawacki-Richter et al. (2019) identified a significant gap in higher education AI research focused on the learner experience. Chen, Chen, and Lin (2020) identified adaptive learning, intelligent tutoring, and automated assessment as primary AI application domains.",
+          "SortOrder": 1,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "b6872143-0554-4f7c-bf51-f1ae46568980",
+              "Text": "Most existing AI-in-education research addresses systemic or institutional concerns rather than course-level student learning.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "5ec19765-4c12-4d41-9d27-d7174e46a972",
+              "Text": "Large language models introduce both opportunities such as personalized tutoring and risks such as hallucinations and over-reliance.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "a0559216-490f-4551-8d49-9ba665724e95",
+              "Text": "The present study responds directly to literature gaps by implementing a semester-long, pedagogically grounded course-level integration.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "7fbe2bb5-da49-4d3c-a437-83d9501e8422",
+          "TopicId": "bde7edf8-7a38-40e7-9fac-39568563dabf",
+          "Title": "Constructivist and Metacognitive Theoretical Grounding",
+          "BodyText": "The scaffolded framework is grounded in Vygotsky\u0027s zone of proximal development and Bloom\u0027s revised taxonomy, progressively transferring cognitive responsibility from instructor to student.",
+          "Notes": "Vygotsky\u0027s zone of proximal development supports the idea that students are first supported within their competence and then guided to operate beyond it. Bloom\u0027s taxonomy maps directly to the three phases: recall and comprehension in Phase 1, application and analysis in Phase 2, and evaluation and creation in Phase 3.",
+          "SortOrder": 2,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "a7bfce00-2168-4b17-8b1d-fa06df286a4c",
+              "Text": "Vygotsky\u0027s zone of proximal development supports gradually transferring prompt-crafting responsibility from instructor to student.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "89fdcc64-d5ff-426f-b45d-e10c1c2889d5",
+              "Text": "Bloom\u0027s revised taxonomy maps to the three phases of the framework, from guided recall through independent creation.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "800b9138-a08c-4dce-9379-804df3f1bb96",
+              "Text": "Constructivist principles ensure AI serves as a cognitive scaffold rather than a replacement for student reasoning.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "89989494-430c-4b1e-8ad4-c4859b111bdd",
+          "TopicId": "bde7edf8-7a38-40e7-9fac-39568563dabf",
+          "Title": "Core Learning Objectives of the Framework",
+          "BodyText": "The intervention targets three core learning objectives: developing practical AI skills, fostering autonomous learning, and establishing ethical frameworks for professional engineering practice.",
+          "Notes": "These objectives were implemented across six courses at a southeastern university and evaluated through 15 graded discussion assignments per course plus end-of-semester surveys.",
+          "SortOrder": 3,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "35b7060b-6c98-4839-8e10-8617d2f6e87a",
+              "Text": "Students develop practical AI skills applicable to discipline-specific engineering problems.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "467de11a-97cc-4d02-b0bf-aae34e498de2",
+              "Text": "Autonomous learning is fostered through guided AI-assisted exploration of complex technical topics.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "92406800-fd08-4cf3-908b-956f306c991f",
+              "Text": "Ethical frameworks are established to guide appropriate AI usage in professional engineering contexts.",
+              "SortOrder": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "d5df135f-4caa-42f7-9427-b9d0edf6a812",
+      "Title": "The Three-Phase Scaffolded Framework",
+      "Summary": "This topic details the semester-long three-phase model through which prompt-crafting responsibility is progressively transferred from instructor to student across 15 graded discussion assignments.",
+      "SortOrder": 1,
+      "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "Elements": [
+        {
+          "Id": "5a6d6032-f47c-45de-9487-6503107d90c6",
+          "TopicId": "d5df135f-4caa-42f7-9427-b9d0edf6a812",
+          "Title": "Overview of the Scaffolded Model",
+          "BodyText": "The framework employs three progressive phases of AI interaction delivered through 15 weekly graded discussion assignments, systematically building student confidence and AI literacy over the semester.",
+          "Notes": "A total of 6 courses \u00D7 15 discussions = 90 discussion instances were assessed. The phased structure ensures students build baseline familiarity before being expected to operate independently.",
+          "SortOrder": 0,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "59270c12-7bab-47c2-a288-438bf60359f3",
+              "Text": "Fifteen graded discussion assignments per course provide consistent, repeated practice with AI tools.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "6d6d20d2-f754-4ab8-b1da-fd49890b0d39",
+              "Text": "The three-phase model systematically increases student autonomy from guided interaction to fully independent prompt crafting.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "ef39d7aa-89c1-40f6-941b-824f59cbfa12",
+              "Text": "Progressive scaffolding builds confidence incrementally rather than requiring immediate independent competence.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "eb30f9e0-bcf7-4c43-b4fe-8fc586b31e1b",
+          "TopicId": "d5df135f-4caa-42f7-9427-b9d0edf6a812",
+          "Title": "Phase 1: Instructor-Provided Prompts",
+          "BodyText": "In Discussions 1 through 7, students received fully constructed prompts strategically designed around concepts that historically caused conceptual confusion, focusing on establishing documentation habits and baseline AI familiarity.",
+          "Notes": "Example prompts include asking AI to explain why O(2n) reduces to O(n) in Big O notation for COP3530, and addressing pandas DataFrame operations in EGN3214. The goal was to build a shared corpus of AI responses comparable across the class.",
+          "SortOrder": 1,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "952ea797-1f1d-414f-8213-cbf890f4c305",
+              "Text": "Instructor-designed prompts targeted known areas of conceptual difficulty from prior course offerings.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "b34ba3f3-1300-434f-ae55-9ceba22154e8",
+              "Text": "Students focused on documenting and analyzing AI responses rather than constructing their own queries.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "9bc6b557-4d93-4cb7-bc60-94716362925e",
+              "Text": "A shared corpus of AI responses across the class enabled peer comparison and critical evaluation.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "b8a16f6a-afec-4e82-8796-c72e4a52d1b2",
+          "TopicId": "d5df135f-4caa-42f7-9427-b9d0edf6a812",
+          "Title": "Phase 2: Guided Prompt Modification",
+          "BodyText": "From approximately Discussion 5 through Discussion 12, students were given sample prompts but explicitly encouraged to modify or replace them to match individual learning goals and professional interests.",
+          "Notes": "In COP4708, students adapted a general database security prompt to reflect specific career interests such as cybersecurity, healthcare informatics, or financial systems. This phase required students to begin thinking about what they wanted to learn from AI rather than simply responding to pre-constructed questions.",
+          "SortOrder": 2,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "389cf7ff-a65b-4181-8a07-5a9601f5b85b",
+              "Text": "Students assumed increasing responsibility for prompt engineering by customizing queries to personal goals.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "57106f8b-a7a8-488d-9dd7-f5effb8d6dd8",
+              "Text": "Broader objectives rather than specific prompts were provided, requiring students to exercise judgment about learning direction.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "1dd33755-df21-4e1b-aa14-48843ac7e677",
+              "Text": "Personalizing prompts to career interests helped students connect AI interactions to professional relevance.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "c04450ad-c2fd-40b9-a246-d0034e37353f",
+          "TopicId": "d5df135f-4caa-42f7-9427-b9d0edf6a812",
+          "Title": "Phase 3: Autonomous Prompt Crafting and Self-Evaluation",
+          "BodyText": "In Discussions 10 through 15, students received only a broad learning objective and independently crafted prompts, evaluated AI responses against their intent, and reflected critically on both output quality and their own learning.",
+          "Notes": "An example directive was to \u0027use AI to investigate a sorting algorithm relevant to large-scale data processing\u0027 without specifying which algorithm or how to frame the question. This phase introduced an explicit self-evaluation requirement, closing the loop between student intent and AI output and operationalizing the metacognitive goals of the framework.",
+          "SortOrder": 3,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "d1c94e4f-5c38-4f94-8610-2e195cec0021",
+              "Text": "Students independently crafted prompts from broad learning objectives without instructor-specified question framing.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "35c1bf56-e943-4f8c-9803-1f28895f371a",
+              "Text": "Self-evaluation required students to assess whether the AI response adequately addressed their intended question.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "135d9d39-f0b7-409a-9940-1e7a677450fe",
+              "Text": "Metacognitive reflection was formalized by requiring students to identify what additional prompting or verification was needed.",
+              "SortOrder": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "b7cfaf25-2fb2-4a15-929d-d5e2457491a0",
+      "Title": "Discussion Assignment Structure and Documentation Format",
+      "Summary": "This topic covers the standardized documentation format used across all 15 discussions, the peer review component, and the structural mechanisms designed to prevent passive transcription of AI outputs.",
+      "SortOrder": 2,
+      "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "Elements": [
+        {
+          "Id": "7ac3d2d6-b288-4b4e-bf43-5070db5951b9",
+          "TopicId": "b7cfaf25-2fb2-4a15-929d-d5e2457491a0",
+          "Title": "Standardized Four-Part Documentation Format",
+          "BodyText": "Every AI-assisted discussion post followed a standardized format requiring students to record the AI tool and version used, the exact prompt submitted, the AI response, and the student\u0027s own critical analysis and reflection.",
+          "Notes": "The four sections are: AI and Version Used, Prompt Used, AI Response, and Student Response and Comments. This format was consistent across all six courses and all 15 discussions, enabling cross-course comparison and maintaining documentation rigor.",
+          "SortOrder": 0,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "f285e9e8-ac42-41f7-a872-2d52495c7257",
+              "Text": "Documenting the AI tool and version used supports reproducibility and awareness of differences between AI systems.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "397223c3-7635-4278-8d12-d04f336bcca8",
+              "Text": "Recording the exact prompt used allows students and peers to evaluate prompt quality and specificity.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "9a82a173-6551-42f1-86e2-63bfdb3f9e7b",
+              "Text": "The Student Response and Comments section requires original analysis rather than passive transcription of AI output.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "8abe3941-b802-4ece-88a8-f0b6abbc7c1d",
+          "TopicId": "b7cfaf25-2fb2-4a15-929d-d5e2457491a0",
+          "Title": "The Student Response and Comments Requirement",
+          "BodyText": "The mandatory Student Response and Comments section required every post to include original thought, verification against course materials, and personal reflection on AI response quality.",
+          "Notes": "This requirement was explicitly designed to prevent students from treating AI as an answer key. Students were held accountable for verifying the accuracy of AI-generated engineering content and documenting their reasoning.",
+          "SortOrder": 1,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "96373154-b167-4705-b349-e35b6b1b5562",
+              "Text": "Students must critically evaluate and verify AI outputs rather than accepting them at face value.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "3bec857a-1114-47c3-94ae-849de6329b62",
+              "Text": "Personal reflection on AI response quality develops metacognitive awareness of AI limitations.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "49df9abd-b581-4078-96a0-fda275c25d81",
+              "Text": "Verification against course materials ensures AI serves as a study partner rather than a replacement for learning.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "bf663819-c2be-4abb-9498-e8f491ea9f06",
+          "TopicId": "b7cfaf25-2fb2-4a15-929d-d5e2457491a0",
+          "Title": "Mandatory Peer Review Component",
+          "BodyText": "Students were required to comment on at least one peer\u0027s discussion per assignment, encouraging comparison of AI responses across different prompts and tools and evaluation of peer reflections.",
+          "Notes": "Peer comments enriched learning by exposing students to variation in AI responses to similar prompts. This structure also reinforced critical comparison skills and demonstrated that different prompts can yield substantially different outputs from the same AI tool.",
+          "SortOrder": 2,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "cd2f2d6b-0eb1-4a0c-9251-e2673f591347",
+              "Text": "Peer review exposed students to the variability of AI outputs across different prompts and tools.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "645fb46c-77c1-4662-832d-204897bb1587",
+              "Text": "Evaluating peer reflections reinforced critical thinking skills beyond one\u0027s own AI interactions.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "2f3fe412-2a3a-4db7-b4ae-ec01be80cd45",
+              "Text": "Cross-peer comparison of AI responses deepened understanding of how prompt construction affects output quality.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "98a5586f-46a9-4a00-aa37-d3ee66210cde",
+          "TopicId": "b7cfaf25-2fb2-4a15-929d-d5e2457491a0",
+          "Title": "Sample Prompt Examples Across Courses",
+          "BodyText": "Prompts were designed to be specific yet open-ended enough to require personal reflection, spanning fundamental syntax, conceptual clarity, architectural reasoning, and professional security contexts.",
+          "Notes": "Representative prompts include: generating a random integer in JavaScript (COP4813), explaining object definition versus instantiation (COP4813), comparing lists and arrays (COP3530), and applying password management best practices to a specific professional interest (COP4708). These examples illustrate how prompts were tailored to course content while requiring students to engage personally with the material.",
+          "SortOrder": 3,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "23122fe7-806f-4f70-b0e9-195b838a3cf3",
+              "Text": "Syntax-level prompts build baseline comfort with AI for concrete, verifiable coding tasks.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "c8463ee6-8e84-40a2-b5b4-cf017ec00ded",
+              "Text": "Conceptual prompts require students to assess whether AI explanations align with course theory.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "99f751b5-4737-4368-a0dd-65b1dab3d767",
+              "Text": "Professionally contextualized prompts connect AI interactions to real-world engineering practice.",
+              "SortOrder": 2
+            },
+            {
+              "Id": "e32a524d-f151-4f83-8b6b-b78d1a85f349",
+              "Text": "Security and architecture prompts require higher-order reasoning that AI alone cannot reliably supply.",
+              "SortOrder": 3
+            }
+          ]
+        },
+        {
+          "Id": "eedc4537-4753-4c4b-87be-95780368bb70",
+          "TopicId": "b7cfaf25-2fb2-4a15-929d-d5e2457491a0",
+          "Title": "External Benchmarking and Limitation Identification",
+          "BodyText": "Periodic self-assessments using external tools such as W3Schools quizzes allowed students to independently verify their knowledge against AI-generated content and identify topics where AI explanations fall short.",
+          "Notes": "Big O notation was cited as a topic where AI often fails to simplify correctly, requiring verification against course theory. This mechanism reinforced the principle that AI is a study partner, not an authoritative source.",
+          "SortOrder": 4,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "97b3151d-3c75-49a3-98ff-ee692929a432",
+              "Text": "External benchmarking tools provide an independent check on AI-generated explanations.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "00d9d671-3fc9-461e-9e51-3dc2421e52b7",
+              "Text": "Identifying topics where AI commonly errs strengthens students\u0027 critical evaluation skills.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "d78c69ab-906e-4503-8f88-a86e3f679fcf",
+              "Text": "Comparing self-assessment results with AI outputs builds awareness of AI limitations in precision technical domains.",
+              "SortOrder": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "141250c4-8293-4146-a597-ee7ad287bc37",
+      "Title": "Ethical Considerations and Academic Integrity",
+      "Summary": "This topic addresses how the framework integrates ethical AI use and academic integrity through assignment design, mandatory reflection, and a culture of student accountability rather than prohibition.",
+      "SortOrder": 3,
+      "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "Elements": [
+        {
+          "Id": "f87e3c95-6aa6-40cd-b76a-4c8cd7889924",
+          "TopicId": "141250c4-8293-4146-a597-ee7ad287bc37",
+          "Title": "Design-Based Approach to Academic Integrity",
+          "BodyText": "Academic integrity is addressed through assignment design rather than prohibition, using problem complexity, mandatory reflection, and verification responsibility as the primary safeguards.",
+          "Notes": "The three mechanisms are: problem complexity (engineering problems often exceed unmodified AI capabilities), mandatory reflection (students document and critically evaluate AI outputs), and verification responsibility (students are accountable for the accuracy of their engineering work). The framework treats AI as a study partner, not an answer key.",
+          "SortOrder": 0,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "74a7eca8-fa33-4756-9667-255a4be0690b",
+              "Text": "Engineering problem complexity often exceeds what unmodified AI responses can reliably address.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "abeb320a-1d05-41d2-97a6-473af16695d7",
+              "Text": "Mandatory documentation of the AI interaction process deters passive copying of AI outputs.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "9f050cfa-1abb-461f-8459-6c90917e59ab",
+              "Text": "Students bear personal accountability for verifying the accuracy of all AI-assisted engineering work.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "79253032-7876-407d-b006-d4e387ac3904",
+          "TopicId": "141250c4-8293-4146-a597-ee7ad287bc37",
+          "Title": "Over-Reliance and Erosion of Foundational Skills",
+          "BodyText": "Over-reliance on AI was the dominant student concern identified in end-of-semester surveys, with students fearing that dependence could erode fundamental problem-solving and critical thinking skills.",
+          "Notes": "Survey open-ended responses highlighted fears that AI dependence could reduce genuine skill development. One student stated: \u0027Engineering is intentionally a precise field. This course proved that you need to still have an understanding in engineering when using AI because not all the time will the response be completely accurate.\u0027",
+          "SortOrder": 1,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "d5282a69-be5b-43e0-843a-480972cc6e7a",
+              "Text": "Students recognized that AI cannot substitute for foundational engineering understanding, especially in precision contexts.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "17ea1beb-27bc-4c63-864a-b888a28cf7ab",
+              "Text": "Over-reliance risk is mitigated by requiring students to verify and reflect on every AI response.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "7c948a56-cb28-40aa-bf39-cdea41d0ad80",
+              "Text": "The framework explicitly positions AI as a tool that amplifies rather than replaces analytical capability.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "665b5f70-c148-4741-a541-5a2296caaaea",
+          "TopicId": "141250c4-8293-4146-a597-ee7ad287bc37",
+          "Title": "AI Accuracy, Hallucinations, and Verification Practices",
+          "BodyText": "Accuracy and reliability concerns, particularly AI hallucinations, were recurring themes in student responses, leading to strong emphasis on verification practices throughout the framework.",
+          "Notes": "Students were taught to treat AI as a study partner and to verify outputs against course materials, textbooks, and external benchmarking tools. One student noted: \u0027Always double check\u2014can\u0027t 100% trust AI results. Don\u0027t just blindly copy and paste without checking and understanding the material.\u0027",
+          "SortOrder": 2,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "52678cd2-7918-46de-ac2f-cce1fd9d55fc",
+              "Text": "AI hallucinations pose particular risks in engineering contexts where precision and accuracy are critical.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "2712f44b-c432-4a64-aa65-359986c08b40",
+              "Text": "Verification against authoritative course materials is a required component of every discussion post.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "a312ff58-3504-44c1-8622-2a53a0a9ee21",
+              "Text": "Developing a habit of skeptical verification is itself a core AI literacy outcome of the framework.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "c9759d5b-55ce-4358-91f9-0becb2753e92",
+          "TopicId": "141250c4-8293-4146-a597-ee7ad287bc37",
+          "Title": "Ethical Awareness as a Professional Engineering Skill",
+          "BodyText": "Students and instructors identified ethical AI literacy, including appropriate use boundaries, data privacy, and professional responsibility, as an essential career competency for engineering graduates.",
+          "Notes": "Student survey responses noted uncertainty about appropriate use boundaries and concern about job market impacts of AI. Future implementations call for expanded ethical discourse on data security, privacy, and professional boundaries. One student commented: \u0027I think people fear what they don\u0027t fully understand. AI is wonderful, but don\u0027t lose your ability to critically think.\u0027",
+          "SortOrder": 3,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "148ee8ef-aeca-42af-b66a-3345eac729fc",
+              "Text": "Understanding appropriate boundaries for AI use is a professional competency, not merely an academic policy concern.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "8960e378-3f75-4dd4-9b37-e869b0ed07e5",
+              "Text": "Data security and privacy considerations are emerging ethical dimensions of AI use in engineering practice.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "f98a8728-8496-4dc0-b028-7e8daf15e894",
+              "Text": "Ethical AI literacy prepares students to navigate professional environments where AI use guidelines may be ambiguous.",
+              "SortOrder": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "0950b6ec-f791-4888-8f98-c348e9540f9e",
+      "Title": "Research Methodology and Study Design",
+      "Summary": "This topic describes the quasi-experimental longitudinal design, participant courses, survey instruments, and data analysis methods used to evaluate the AI integration framework.",
+      "SortOrder": 4,
+      "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "Elements": [
+        {
+          "Id": "e8b98ad1-1147-4aca-afdb-af04b0a8f94d",
+          "TopicId": "0950b6ec-f791-4888-8f98-c348e9540f9e",
+          "Title": "Research Design and Questions",
+          "BodyText": "The study employed a quasi-experimental, longitudinal design tracking pre-to-post changes across a full 15-week semester in six undergraduate engineering and IT courses.",
+          "Notes": "Two core research questions guided the study: (1) How does progressive AI prompt responsibility affect student engagement and critical evaluation skills? (2) What are student perceptions of AI utility, confidence, and ethical considerations after a structured semester-long integration?",
+          "SortOrder": 0,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "f2f52999-8ded-4680-8704-80e549c60ead",
+              "Text": "A longitudinal design captured skill development over a full semester rather than at a single point in time.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "ba2192b2-29de-473e-b95f-6a2b05ae504c",
+              "Text": "Quasi-experimental methods were appropriate given the naturalistic classroom implementation context.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "43cae98f-c34a-4f88-bef9-2633a0d2b16c",
+              "Text": "Both engagement and perception outcomes were tracked to provide a comprehensive evaluation of the framework.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "ce874b77-473e-4fa7-ba32-cefaedd5ff97",
+          "TopicId": "0950b6ec-f791-4888-8f98-c348e9540f9e",
+          "Title": "Participant Courses and Population",
+          "BodyText": "The study was conducted across six courses spanning both lower- and upper-division undergraduate levels in engineering and information technology at a southeastern university.",
+          "Notes": "Courses included EGN3443 (Engineering Statistics), CEN3722 (Human-Computer Interaction), EGN3214 (Engineering Programming with Python), COP4813 (Web Applications), COP3530 (Data Structures), and COP4708 (Database Systems). This range provided variation in technical backgrounds and prior AI exposure.",
+          "SortOrder": 1,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "62e31295-5b65-4d67-87dd-af50b55011a8",
+              "Text": "Six courses across two academic levels provided diversity in student technical backgrounds and prior AI familiarity.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "815eae3e-56cc-4535-88e1-4e2fcebf03fe",
+              "Text": "Including both engineering and IT courses allowed examination of AI integration across different technical disciplines.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "447601e1-3e79-46cb-bdb3-636b2d1ed53f",
+              "Text": "The range of course types tests the generalizability of the scaffolded framework beyond a single domain.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "20700089-6389-478c-ac1b-42b29cfde0c7",
+          "TopicId": "0950b6ec-f791-4888-8f98-c348e9540f9e",
+          "Title": "Survey Instrument Design",
+          "BodyText": "End-of-semester surveys included five Likert-scale questions assessing confidence, perceived utility, accuracy concern, ethical awareness, and future use likelihood, plus six open-ended questions probing specific experiences and recommendations.",
+          "Notes": "Likert responses used a 1 (Strongly Disagree) to 5 (Strongly Agree) scale. Open-ended questions addressed AI-enhanced learning examples, concerns about AI in engineering, suggestions for future implementation, advice for future students, and overall reflections. Response rates ranged from 38\u201345 per open-ended question and 87 total Likert responses.",
+          "SortOrder": 2,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "9e98993e-fa79-4244-9cd7-cf0191f12766",
+              "Text": "Likert-scale questions quantified student confidence, utility perception, and ethical awareness across all six courses.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "287e330a-6dbf-4614-b0c5-fdb36f27f885",
+              "Text": "Open-ended questions captured nuanced student experiences, specific examples, and suggestions not addressable by fixed scales.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "ffa2a1b4-06c6-4254-b798-590ede430097",
+              "Text": "Survey response rates of 38\u201345 per question across six courses provided a substantive descriptive dataset.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "d9dc714d-2147-4050-bcc9-63d03ea4836f",
+          "TopicId": "0950b6ec-f791-4888-8f98-c348e9540f9e",
+          "Title": "Data Analysis Approach",
+          "BodyText": "Likert-scale responses were analyzed using descriptive statistics reported by course, while open-ended responses were analyzed through inductive thematic coding by two independent coders.",
+          "Notes": "Two coders independently identified recurring themes, reconciled disagreements, and grouped responses into summary categories. No inferential statistics were applied to open-ended data; findings are presented as descriptive and illustrative rather than confirmatory. Representative verbatim student responses were selected to illustrate each theme.",
+          "SortOrder": 3,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "da34a4b1-d775-448b-9b99-4df26dcfcf46",
+              "Text": "Course-level reporting of Likert data preserved variation across different student populations and disciplines.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "4075cbeb-ebff-431a-b7a6-c35ec3ecd446",
+              "Text": "Inductive thematic coding allowed themes to emerge from student responses rather than being imposed by predetermined categories.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "9873b00b-6ded-414b-bedb-7adcd6de1275",
+              "Text": "Findings are explicitly framed as descriptive and illustrative, appropriate for the sample size and study design.",
+              "SortOrder": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "48383fc1-61ba-45b7-8fe4-f6fcd93713c7",
+      "Title": "Survey Results and Student Outcomes",
+      "Summary": "This topic presents findings from the end-of-semester surveys, covering Likert-scale confidence and utility results alongside thematic analysis of open-ended student responses across all six courses.",
+      "SortOrder": 5,
+      "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "Elements": [
+        {
+          "Id": "4fbeeba3-3953-4c61-b585-fd52862b5013",
+          "TopicId": "48383fc1-61ba-45b7-8fe4-f6fcd93713c7",
+          "Title": "AI as an On-Demand Learning Resource",
+          "BodyText": "Immediate clarification and 24/7 availability were the most commonly cited benefits of AI integration, with students describing AI as a study buddy that provided instant explanations, alternative perspectives, and step-by-step breakdowns.",
+          "Notes": "Students noted that AI provided access to explanations without waiting for office hours, offered direction to supplementary resources, and identified errors in student work. One student stated: \u0027AI helped by giving clear explanations, breaking down complex topics, and providing quick examples that made the course material easier to understand and apply.\u0027",
+          "SortOrder": 0,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "8411a024-696f-45ce-b959-da39233c89ca",
+              "Text": "AI availability outside office hours enabled personalized, iterative learning at any time.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "af16b266-bec4-483d-beba-eaea129fb53d",
+              "Text": "Students valued AI for providing alternative explanations and perspectives beyond course materials.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "f07c0746-ad3d-496b-b766-98fd9f865743",
+              "Text": "Error identification in student code and calculations was a particularly cited practical benefit.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "5779b04b-e0f3-4572-8cb3-e277980aaaef",
+          "TopicId": "48383fc1-61ba-45b7-8fe4-f6fcd93713c7",
+          "Title": "Improvements in Prompt Engineering and AI Confidence",
+          "BodyText": "End-of-semester survey results indicated high levels of student confidence in writing effective prompts and using AI tools for technical problem-solving in future professional contexts.",
+          "Notes": "A majority of students reported they could write effective prompts and felt confident using AI tools in future careers. The structured progression from provided prompts through modification to independent crafting was credited with building this confidence incrementally.",
+          "SortOrder": 1,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "ae4ebdd0-7437-42fc-bbac-e9565abc8f2f",
+              "Text": "Students who completed all three phases reported confidence in independently crafting AI prompts for technical tasks.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "6f6bc766-501e-44b2-864e-100b60e56783",
+              "Text": "Structured practice across 15 discussions built prompt engineering skill through repetition and progressive challenge.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "b26bc9d3-fcac-4a5b-905c-2e234bf4700d",
+              "Text": "Students anticipated applying AI literacy skills directly to their engineering careers after graduation.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "96c2d558-a79d-4d15-99cc-3f1c5f305612",
+          "TopicId": "48383fc1-61ba-45b7-8fe4-f6fcd93713c7",
+          "Title": "Critical Evaluation and Verification Skill Development",
+          "BodyText": "Significant improvements were noted in students\u0027 ability to verify AI outputs, with many recognizing the specific risk of hallucinations in precision engineering contexts.",
+          "Notes": "The mandatory Student Response and Comments requirement was credited with developing critical evaluation habits. Students in engineering courses specifically noted that AI responses sometimes contained inaccuracies that required verification against course theory, reinforcing the importance of foundational knowledge.",
+          "SortOrder": 2,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "54aa6cc0-6fe0-4019-abd8-2b9f21ae7da2",
+              "Text": "Students developed the habit of cross-checking AI outputs against course materials and external benchmarking tools.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "683bc5bc-bfbf-423b-8a5a-d4ab8f895189",
+              "Text": "Recognition of AI hallucination risk was particularly pronounced among students in precision-oriented engineering courses.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "1aec5cf2-e265-4ad4-b176-771bb10798ae",
+              "Text": "Peer review further strengthened critical evaluation by exposing students to divergent AI outputs for similar prompts.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "fdfab638-dbe3-4386-ac56-ea711ddf57d7",
+          "TopicId": "48383fc1-61ba-45b7-8fe4-f6fcd93713c7",
+          "Title": "Student Concerns: Over-Reliance, Accuracy, and Job Market",
+          "BodyText": "Over-reliance, accuracy and reliability concerns, academic integrity, loss of critical thinking, and job market impacts were the dominant themes in student concern responses.",
+          "Notes": "One student expressed concern that people will apply to jobs while being unqualified but still succeed using AI, reflecting broader anxieties about professional standards. Another noted: \u0027Use it wisely and don\u0027t abuse it because it\u0027s a powerful tool that can make you very lazy if you aren\u0027t using it for the right reasons.\u0027",
+          "SortOrder": 3,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "fc7c746c-8a72-4f00-a4b7-3b605e72f9e3",
+              "Text": "Over-reliance on AI risks eroding the foundational problem-solving skills essential to engineering practice.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "b3900e65-ae49-456f-bf0b-60ec32c4681f",
+              "Text": "Accuracy and hallucination concerns were particularly salient for students in precision technical disciplines.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "8b984ad8-7955-486f-b303-6f299cfe2698",
+              "Text": "Students expressed uncertainty about how AI will affect professional qualifications and job market competitiveness.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "b10a2a7d-9c32-4341-b3f4-79a3791f745d",
+          "TopicId": "48383fc1-61ba-45b7-8fe4-f6fcd93713c7",
+          "Title": "Student Recommendations for Future Implementations",
+          "BodyText": "Students most frequently requested clearer guidelines on when and how AI may be used, more structured prompt engineering training, in-class demonstrations, and a sustained balance between AI assistance and core learning objectives.",
+          "Notes": "A recurring theme was that students wanted more guidance on appropriate use rather than fewer restrictions. One student suggested requiring documentation of exactly how AI was used per assignment. Another recommended greater emphasis on student-written prompts. These suggestions align with the framework\u0027s future directions.",
+          "SortOrder": 4,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "bc66ca76-d28e-4051-9739-1d34e8dcb1c8",
+              "Text": "Clearer use guidelines help students navigate ambiguity about appropriate AI engagement in academic work.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "506689c1-a79b-4493-bb5c-2ce1f2a13e10",
+              "Text": "In-class demonstrations and dedicated prompt engineering workshops would accelerate skill development.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "8f2e156a-c350-435a-a647-ca72b96623b1",
+              "Text": "Maintaining balance between AI assistance and foundational learning objectives was a consistent student priority.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "0f2f1a7f-f4de-4415-a1f4-c4d4dc6dca4f",
+          "TopicId": "48383fc1-61ba-45b7-8fe4-f6fcd93713c7",
+          "Title": "Overall Student Sentiment and Professional Value",
+          "BodyText": "The dominant sentiment across additional comments was positive, with students expressing appreciation for formal AI integration and recognizing structured AI discussions as preparation for modern engineering practice.",
+          "Notes": "One student stated: \u0027Thank you for encouraging the use of AI. It has grown me as a professional and I would not have used it if it weren\u0027t for this class.\u0027 Another noted: \u0027I think people fear what they don\u0027t fully understand. AI is wonderful, but don\u0027t lose your ability to critically think.\u0027 These responses suggest that scaffolded AI integration, when paired with reflection requirements, is perceived as a legitimate and valuable pedagogical approach.",
+          "SortOrder": 5,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "26a06d7a-675b-4f03-85eb-711cbbe569b1",
+              "Text": "Students valued having AI formally integrated into coursework rather than left to unsupported informal use.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "7a9508d0-d655-4c29-a42b-66998b385210",
+              "Text": "The structured framework was credited with developing professional skills students did not anticipate gaining in technical courses.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "af5f18b3-998a-492c-86fa-8dbbc554bcf1",
+              "Text": "Reflection requirements were seen as essential to making AI integration educationally meaningful rather than superficial.",
+              "SortOrder": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "c969b19c-ff40-4c11-bdeb-b5d0999dafda",
+      "Title": "Conclusions and Future Directions",
+      "Summary": "This topic summarizes the effectiveness of the framework, key improvements in student AI literacy, and recommendations for expanding and refining AI integration in engineering and IT education.",
+      "SortOrder": 6,
+      "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+      "Elements": [
+        {
+          "Id": "dcdd2f49-1c6f-4edb-9619-980a673ca1db",
+          "TopicId": "c969b19c-ff40-4c11-bdeb-b5d0999dafda",
+          "Title": "Effectiveness of the Scaffolded Framework",
+          "BodyText": "The systematic pedagogical framework demonstrated significant effectiveness in transitioning students from passive consumers of AI-generated content to active, independent problem-solvers across six technical courses.",
+          "Notes": "The peer comment structure enriched learning by exposing students to variation in AI responses to similar prompts. The Student Response and Comments requirement ensured AI served as a cognitive scaffold rather than a replacement for analytical rigor.",
+          "SortOrder": 0,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "b7ae5262-b675-4a7d-b1f0-e0275ed8ed56",
+              "Text": "Students progressed from passive AI consumers to active evaluators capable of independent prompt crafting.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "341b8db7-0d33-4686-9d25-8b0e98ad2c3c",
+              "Text": "The structured documentation format maintained analytical rigor and prevented passive transcription of AI outputs.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "c3e7c72e-d88d-4b2c-a407-8c4263769279",
+              "Text": "Peer review exposed variation in AI outputs and reinforced critical comparison as a core learning activity.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "c4717ac4-ddfd-4879-a223-9301687fa61d",
+          "TopicId": "c969b19c-ff40-4c11-bdeb-b5d0999dafda",
+          "Title": "Key Improvements in AI Literacy",
+          "BodyText": "Survey findings indicate high student confidence in AI tool use, effective prompt writing, and AI output verification, with particular growth in recognizing hallucination risks relevant to engineering precision.",
+          "Notes": "The availability of AI as an on-demand study resource enabled personalized, iterative learning that traditional office hours cannot match in scale. Students also demonstrated growing awareness of AI as a career skill rather than merely an academic convenience.",
+          "SortOrder": 1,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "b00e2b07-4147-419c-a7e8-2b90160277ec",
+              "Text": "Students demonstrated measurable confidence in writing effective prompts for discipline-specific engineering problems.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "77913073-d423-4f9c-b04b-3cf3f07975fb",
+              "Text": "Verification skills improved significantly, with students actively cross-checking AI outputs against authoritative sources.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "48e87c17-58b0-42ab-9833-643aacd0573d",
+              "Text": "AI literacy was increasingly recognized by students as a professional career skill rather than an academic shortcut.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "d3ff1257-8929-429a-9cfd-77755470d952",
+          "TopicId": "c969b19c-ff40-4c11-bdeb-b5d0999dafda",
+          "Title": "Recommendations for Advanced Prompt Engineering Instruction",
+          "BodyText": "Future implementations should include formal instruction on advanced prompt engineering techniques and guidance on selecting specialized AI tools for specific technical domains.",
+          "Notes": "Assignments must continue to evolve to focus on verifying logic and documenting the AI-human collaborative process rather than simply producing AI-generated outputs. Student suggestions for workshops and in-class demonstrations directly support this recommendation.",
+          "SortOrder": 2,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "ea899654-3fe5-4818-9873-df7c760399c8",
+              "Text": "Formal prompt engineering instruction would accelerate student skill development beyond what repeated practice alone achieves.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "5dbdc6e3-0a45-489c-a405-f964e0bb0db1",
+              "Text": "Guidance on selecting domain-specific AI tools prepares students for the varied AI ecosystem in professional engineering.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "151ad387-7476-4d68-a2e2-36409ab8c001",
+              "Text": "Assignments should increasingly emphasize the AI-human collaborative process and logic verification over output production.",
+              "SortOrder": 2
+            }
+          ]
+        },
+        {
+          "Id": "3e9fce1f-b2b5-45aa-9c54-b8173dc2ba27",
+          "TopicId": "c969b19c-ff40-4c11-bdeb-b5d0999dafda",
+          "Title": "Expanded Ethical Discourse and Future Research",
+          "BodyText": "Future iterations require expanded ethical discourse on data security, privacy, and professional boundaries, along with controlled longitudinal studies to quantify learning outcomes across a wider range of courses.",
+          "Notes": "There is strong justification for expanding this approach to a wider range of engineering and IT coursework. Controlled longitudinal studies with comparison groups would allow quantification of learning outcomes beyond the descriptive findings of the present study.",
+          "SortOrder": 3,
+          "CreatedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "ModifiedDate": "2026-06-18T15:45:31.7566893-04:00",
+          "Items": [
+            {
+              "Id": "17672a76-8375-44ab-929b-c4c7ce0e3a68",
+              "Text": "Data security, privacy, and professional boundary discussions must be formalized within AI integration curricula.",
+              "SortOrder": 0
+            },
+            {
+              "Id": "0a48d03a-49f6-4657-a87f-ab5a43c2145e",
+              "Text": "Expanding the framework to additional engineering disciplines would test its generalizability and scalability.",
+              "SortOrder": 1
+            },
+            {
+              "Id": "1591f9a0-f0bd-4b09-9c67-1ec95728c463",
+              "Text": "Controlled longitudinal studies are needed to move beyond descriptive findings toward quantifiable causal learning outcomes.",
+              "SortOrder": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "TotalElementCount": 31
+}
